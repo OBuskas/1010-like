@@ -2,7 +2,6 @@ import { useEffect } from 'react'
 import { GameCanvas } from './components/GameCanvas'
 import { HUD } from './components/HUD'
 import { GameOverlay } from './components/GameOverlay'
-import { DevPanel } from './components/DevPanel'
 import { useScoreStore } from './store/scoreStore'
 
 function App() {
